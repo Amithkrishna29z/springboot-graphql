@@ -1,0 +1,25 @@
+type Query {
+    getUser(id: ID):User 
+    getAllUsers: [User]
+}
+
+type Mutation {
+    createUser(input: UserInput): User
+}
+
+type User {
+    id: ID
+    name: String
+    email: String
+    posts: [Post]
+}
+
+type Post {
+    id: ID
+    title: String
+}
+
+input UserInput {
+    name: String
+    email: String
+}
